@@ -12,7 +12,7 @@ ARG PNPM_VERSION=10.14.0
 ARG YARN_VERSION=4.9.2
 
 # Check for updates at https://github.com/oven-sh/bun/releases
-ARG BUN_VERSION=1.2.5
+ARG BUN_VERSION=1.2.21
 
 # See https://github.com/nodesource/distributions#installation-instructions
 # Always update NODEJS_VERSION with a compatible NPM_VERSION 
